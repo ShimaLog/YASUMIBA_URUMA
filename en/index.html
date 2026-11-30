@@ -166,9 +166,22 @@
       align-items: flex-end;
       padding: clamp(116px, 13vw, 174px) 24px clamp(68px, 8vw, 104px);
       color: #fff;
-      background:
-        linear-gradient(0deg, rgba(28,28,26,0.62) 0%, rgba(28,28,26,0.15) 55%, rgba(28,28,26,0.05) 100%),
-        url("../photos/spots/kafu-banta-hero.jpg") center / cover no-repeat;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-slides { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+    .hero-slides::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(28,28,26,0.62) 0%, rgba(28,28,26,0.15) 55%, rgba(28,28,26,0.05) 100%);
+    }
+    .hero-slides img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; }
+    .hero-slides img:first-child { opacity: 1; }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-slides img { transform: none !important; opacity: 0 !important; }
+      .hero-slides img:first-child { opacity: 1 !important; }
     }
 
     .hero-inner {
@@ -745,10 +758,12 @@
       .hero {
         min-height: 100svh;
         padding: 98px 20px 54px;
-        background-image:
-          linear-gradient(0deg, rgba(28,28,26,0.62) 0%, rgba(28,28,26,0.15) 55%, rgba(28,28,26,0.05) 100%),
-          url("../photos/spots/kafu-banta-hero-sp.jpg");
       }
+
+      .hero-slides img:nth-child(1) { object-position: 35% 50%; }
+      .hero-slides img:nth-child(2) { object-position: 50% 50%; }
+      .hero-slides img:nth-child(3) { object-position: 60% 50%; }
+      .hero-slides img:nth-child(4) { object-position: 50% 50%; }
 
       .hero h1 {
         max-width: 100%;
@@ -999,19 +1014,19 @@
     .journey-description .route-note { max-width: none; margin-top: 0; font-size: 16px; }
     .journey-description .route-note > p { max-width: none; margin: 0; }
     .journey-description .route-note > img { margin-top: 12px; width: 100%; max-width: 480px; aspect-ratio: 3 / 2; object-fit: cover; display: block; border: 0; border-radius: 0; box-shadow: none; }
-    #journey-1-2 .route-photos { position: relative; margin-top: 12px; width: 100%; max-width: 480px; aspect-ratio: 3 / 2; cursor: pointer; touch-action: pan-y pinch-zoom; }
-    #journey-1-2 .route-photos img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; border: 0; border-radius: 0; box-shadow: none; opacity: 1; transition: opacity 300ms; }
-    #journey-1-2 .route-photos img[aria-hidden="true"] { opacity: 0; pointer-events: none; }
-    #journey-1-2 .route-photo-count { position: absolute; right: 8px; bottom: 8px; z-index: 1; padding: 4px 8px; background: rgba(28,28,26,.55); color: #fff; font-family: var(--en); font-size: 12px; pointer-events: none; }
-    #journey-1-2 .route-photo-thumbnails { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; width: 100%; max-width: 480px; margin-top: 8px; }
-    #journey-1-2 .route-photo-thumbnails button { min-width: 0; padding: 0; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent; opacity: .55; cursor: pointer; }
-    #journey-1-2 .route-photo-thumbnails button img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border: 0; border-radius: 0; box-shadow: none; }
-    #journey-1-2 .route-photo-thumbnails button[aria-pressed="true"] { opacity: 1; border-bottom-color: var(--ink); }
-    #journey-1-2 .route-photo-thumbnails button:hover { opacity: .85; }
-    #journey-1-2 .route-photo-thumbnails button:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; }
-    #journey-1-2 .route-photo-label { color: var(--brown); font-size: 13px; }
+    .route-note .route-photos { position: relative; margin-top: 12px; width: 100%; max-width: 480px; aspect-ratio: 3 / 2; cursor: pointer; touch-action: pan-y pinch-zoom; }
+    .route-note .route-photos img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; border: 0; border-radius: 0; box-shadow: none; opacity: 1; transition: opacity 300ms; }
+    .route-note .route-photos img[aria-hidden="true"] { opacity: 0; pointer-events: none; }
+    .route-note .route-photo-count { position: absolute; right: 8px; bottom: 8px; z-index: 1; padding: 4px 8px; background: rgba(28,28,26,.55); color: #fff; font-family: var(--en); font-size: 12px; pointer-events: none; }
+    .route-note .route-photo-thumbnails { display: grid; grid-template-columns: repeat(var(--photo-count, 3), minmax(0,1fr)); gap: 8px; width: 100%; max-width: 480px; margin-top: 8px; }
+    .route-note .route-photo-thumbnails button { min-width: 0; padding: 0; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent; opacity: .55; cursor: pointer; }
+    .route-note .route-photo-thumbnails button img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border: 0; border-radius: 0; box-shadow: none; }
+    .route-note .route-photo-thumbnails button[aria-pressed="true"] { opacity: 1; border-bottom-color: var(--ink); }
+    .route-note .route-photo-thumbnails button:hover { opacity: .85; }
+    .route-note .route-photo-thumbnails button:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; }
+    .route-note .route-photo-label { color: var(--brown); font-size: 13px; }
     @media (prefers-reduced-motion: reduce) {
-      #journey-1-2 .route-photos img { transition: none; }
+      .route-note .route-photos img { transition: none; }
     }
     .station:focus-visible, .events-tabs button:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; }
     .events { background: var(--base); }
@@ -1105,6 +1120,12 @@
 
   <div class="lp-wrapper">
     <header class="section hero">
+      <div class="hero-slides" aria-hidden="true">
+        <img src="../photos/spots/hero-01-kafu-banta.jpg" alt="" fetchpriority="high">
+        <img data-src="../photos/spots/hero-02-kaichu-road-tower.jpg" alt="">
+        <img data-src="../photos/spots/hero-03-hamahiga-bridge.jpg" alt="">
+        <img data-src="../photos/spots/hero-04-kanehisa-beach.jpg" alt="">
+      </div>
       <div class="hero-inner">
         <p class="kicker">VILLA YASUMIBA OKINAWA URUMA</p>
         <h1>On Okinawa's east coast, there is an Okinawa you haven't seen</h1>
@@ -1174,17 +1195,58 @@
                 <button type="button" class="station" aria-expanded="false" aria-controls="journey-1-3"><span class="station-time">40 min</span><span class="station-dot" aria-hidden="true"></span><span class="station-name">Ikei Island</span></button>
               </div>
               <div class="journey-description" aria-live="polite">
-                <p class="route-note" id="journey-1-0">A 4.7 km road built over the sea, from the Yokatsu Peninsula to Henza Island.</p>
+                <div class="route-note" id="journey-1-0">
+                  <p>A 4.7 km road built over the sea, from the Yokatsu Peninsula to Henza Island.</p>
+                  <div class="route-photos">
+                    <img src="../photos/spots/kaichu-road-drive.jpg" alt="Kaichu Road" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="false">
+                    <img src="../photos/spots/kaichu-road-tower.jpg" alt="Kaichu Road at dusk" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
+                    <img src="../photos/spots/kaichu-road-shore.jpg" alt="The shore along Kaichu Road" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
+                    <img src="../photos/spots/kaichu-road-ayahashi.jpg" alt="Umi-no-Eki Ayahashi-kan" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
+                    <span class="route-photo-count" aria-live="polite">1 / 4</span>
+                  </div>
+                  <div class="route-photo-thumbnails" style="--photo-count: 4">
+                    <button type="button" aria-pressed="true" aria-label="Kaichu Road">
+                      <img src="../photos/spots/kaichu-road-drive.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" aria-pressed="false" aria-label="Kaichu Road at dusk">
+                      <img src="../photos/spots/kaichu-road-tower.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" aria-pressed="false" aria-label="The shore along Kaichu Road">
+                      <img src="../photos/spots/kaichu-road-shore.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" aria-pressed="false" aria-label="Umi-no-Eki Ayahashi-kan">
+                      <img src="../photos/spots/kaichu-road-ayahashi.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+                    </button>
+                  </div>
+                  <div class="route-photo-label">Kaichu Road</div>
+                </div>
                 <div class="route-note" id="journey-1-1" hidden>
                   <p>An island linked by a bridge beyond Kaichu Road, with a village of red-tiled roofs and stone walls.</p>
-                  <img src="../photos/spots/hamahiga-cave.jpg" alt="Rocky shore on Hamahiga Island" width="1200" height="800" loading="lazy" decoding="async">
+                  <div class="route-photos">
+                    <img src="../photos/spots/hamahiga-kanehisa-1.jpg" alt="Kanehisa Beach" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="false">
+                    <img src="../photos/spots/hamahiga-kanehisa-3.jpg" alt="Kanehisa Beach" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
+                    <img src="../photos/spots/hamahiga-bridge.jpg" alt="Hamahiga Bridge" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
+                    <span class="route-photo-count" aria-live="polite">1 / 3</span>
+                  </div>
+                  <div class="route-photo-thumbnails">
+                    <button type="button" aria-pressed="true" aria-label="Kanehisa Beach">
+                      <img src="../photos/spots/hamahiga-kanehisa-1.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" aria-pressed="false" aria-label="Kanehisa Beach">
+                      <img src="../photos/spots/hamahiga-kanehisa-3.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+                    </button>
+                    <button type="button" aria-pressed="false" aria-label="Hamahiga Bridge">
+                      <img src="../photos/spots/hamahiga-bridge.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+                    </button>
+                  </div>
+                  <div class="route-photo-label">Kanehisa Beach</div>
                 </div>
                 <div class="route-note" id="journey-1-2" hidden>
                   <p>A lookout on Miyagi Island, on the grounds of the Nuchi Masu salt factory. "Banta" means cliff in the Okinawan language.</p>
                   <div class="route-photos">
                     <img src="../photos/spots/nuchimasu-cafe.jpg" alt="Nuchi Masu Café" width="1200" height="800" loading="lazy" decoding="async" aria-hidden="false">
-                    <img src="../photos/spots/miyagi-nuchimasu-view.jpg" alt="View from the café" width="1200" height="800" loading="lazy" decoding="async" aria-hidden="true" inert>
-                    <img src="../photos/spots/kafu-banta-view.jpg" alt="Kafu Banta" width="1200" height="800" loading="lazy" decoding="async" aria-hidden="true" inert>
+                    <img src="../photos/spots/miyagi-nuchimasu-view-2611.jpg" alt="View from the café" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
+                    <img src="../photos/spots/kafu-banta-view-2611.jpg" alt="Kafu Banta" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
                     <span class="route-photo-count" aria-live="polite">1 / 3</span>
                   </div>
                   <div class="route-photo-thumbnails">
@@ -1192,10 +1254,10 @@
                       <img src="../photos/spots/nuchimasu-cafe.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async">
                     </button>
                     <button type="button" aria-pressed="false" aria-label="View from the café">
-                      <img src="../photos/spots/miyagi-nuchimasu-view.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async">
+                      <img src="../photos/spots/miyagi-nuchimasu-view-2611.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
                     </button>
                     <button type="button" aria-pressed="false" aria-label="Kafu Banta">
-                      <img src="../photos/spots/kafu-banta-view.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async">
+                      <img src="../photos/spots/kafu-banta-view-2611.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async">
                     </button>
                   </div>
                   <div class="route-photo-label">Nuchi Masu Café</div>
@@ -1224,7 +1286,7 @@
         </div>
         <div class="media-col">
           <figure class="photo-frame">
-            <img src="../photos/spots/kaichu-road-commons.jpg" alt="Kaichu Road in Uruma" loading="lazy">
+            <img src="../photos/spots/kaichu-road-sunset.jpg" alt="Kaichu Road at sunset" width="1600" height="1066" loading="lazy" decoding="async">
           </figure>
         </div>
       </div>
@@ -1718,6 +1780,127 @@
 
   <script>
     (function () {
+      var hero = document.querySelector('.hero');
+      var slides = Array.from(hero.querySelectorAll('.hero-slides img'));
+      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+      var ready = [false, false, false, false];
+      var loaded = false;
+      var visible = false;
+      var current = 0;
+      var previous = 0;
+      var phase = 'hold';
+      var waiting = false;
+      var timer = null;
+      var remaining = 4500;
+      var started = 0;
+      var zooms = [];
+      var fades = [];
+      function running() { return visible && !document.hidden && !reduced.matches; }
+      function zoom(index) {
+        if (zooms[index]) zooms[index].cancel();
+        zooms[index] = slides[index].animate([
+          { transform: 'scale(1)' }, { transform: 'scale(1.04)' }
+        ], { duration: 5700, easing: 'ease-out', fill: 'forwards' });
+        if (!running()) zooms[index].pause();
+      }
+      function schedule(duration) {
+        remaining = duration;
+        if (!running()) return;
+        started = performance.now();
+        timer = window.setTimeout(function () {
+          timer = null;
+          remaining = 0;
+          advance();
+        }, remaining);
+      }
+      function advance() {
+        if (!running()) return;
+        if (phase === 'hold') {
+          var next = (current + 1) % slides.length;
+          if (!ready[next]) { waiting = true; return; }
+          waiting = false;
+          previous = current;
+          current = next;
+          zoom(current);
+          fades = [
+            slides[previous].animate([{ opacity: 1 }, { opacity: 0 }], { duration: 1200, fill: 'forwards' }),
+            slides[current].animate([{ opacity: 0 }, { opacity: 1 }], { duration: 1200, fill: 'forwards' })
+          ];
+          phase = 'fade';
+          schedule(1200);
+        } else {
+          slides[previous].style.opacity = '0';
+          slides[current].style.opacity = '1';
+          fades.forEach(function (animation) { animation.cancel(); });
+          fades = [];
+          if (zooms[previous]) { zooms[previous].cancel(); zooms[previous] = null; }
+          phase = 'hold';
+          schedule(4500);
+        }
+      }
+      function update() {
+        var active = running();
+        zooms.concat(fades).forEach(function (animation) {
+          if (!animation || animation.playState === 'finished') return;
+          if (active) animation.play();
+          else animation.pause();
+        });
+        if (!active && timer !== null) {
+          window.clearTimeout(timer);
+          timer = null;
+          remaining = Math.max(0, remaining - (performance.now() - started));
+        } else if (active && timer === null) {
+          if (waiting) advance();
+          else schedule(remaining);
+        }
+      }
+      function decodeSlide(slide, index) {
+        slide.decode().then(function () {
+          ready[index] = true;
+          if (waiting) update();
+        }).catch(function () {});
+      }
+      function loadSlides() {
+        if (loaded || reduced.matches) return;
+        loaded = true;
+        slides.slice(1).forEach(function (slide, offset) {
+          slide.addEventListener('load', function () { decodeSlide(slide, offset + 1); }, { once: true });
+          slide.src = slide.getAttribute('data-src');
+        });
+      }
+      if (slides[0].complete && slides[0].naturalWidth) decodeSlide(slides[0], 0);
+      else slides[0].addEventListener('load', function () { decodeSlide(slides[0], 0); }, { once: true });
+      reduced.addEventListener('change', function () {
+        if (timer !== null) window.clearTimeout(timer);
+        timer = null;
+        zooms.concat(fades).forEach(function (animation) { if (animation) animation.cancel(); });
+        zooms = [];
+        fades = [];
+        slides.forEach(function (slide, index) { slide.style.opacity = index === 0 ? '1' : '0'; });
+        current = 0;
+        phase = 'hold';
+        waiting = false;
+        remaining = 4500;
+        if (!reduced.matches) {
+          zoom(0);
+          if (document.readyState === 'complete') loadSlides();
+        }
+        update();
+      });
+      document.addEventListener('visibilitychange', update);
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) { visible = entry.isIntersecting; });
+        update();
+      }, { threshold: 0 });
+      observer.observe(hero);
+      if (!reduced.matches) zoom(0);
+      if (document.readyState === 'complete') loadSlides();
+      else window.addEventListener('load', loadSlides, { once: true });
+    })();
+  </script>
+
+  <script>
+    (function () {
       var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
       document.querySelectorAll('.journey').forEach(function (line) {
         var buttons = Array.from(line.querySelectorAll('.station'));
@@ -1738,7 +1921,9 @@
               var active = station === button && opening;
               station.setAttribute('aria-expanded', String(active));
               if (active) station.querySelector('.station-dot').getAnimations().forEach(function (animation) { animation.cancel(); });
-              document.getElementById(station.getAttribute('aria-controls')).hidden = !active;
+              var note = document.getElementById(station.getAttribute('aria-controls'));
+              if (active) note.dispatchEvent(new Event('route-photo-reset'));
+              note.hidden = !active;
             });
             if (!reduced.matches) {
               var nextHeight = description.getBoundingClientRect().height;
@@ -1749,13 +1934,13 @@
           });
         });
       });
-      var kafuNote = document.getElementById('journey-1-2');
-      if (kafuNote) {
-        var photoFrame = kafuNote.querySelector('.route-photos');
+      document.querySelectorAll('.route-note .route-photos').forEach(function (photoFrame) {
+        var note = photoFrame.closest('.route-note');
         var photos = Array.from(photoFrame.querySelectorAll('img'));
-        var photoThumbnails = Array.from(kafuNote.querySelectorAll('.route-photo-thumbnails button'));
-        var photoCount = kafuNote.querySelector('.route-photo-count');
-        var photoLabel = kafuNote.querySelector('.route-photo-label');
+        var photoThumbnails = Array.from(note.querySelectorAll('.route-photo-thumbnails button'));
+        var photoCount = note.querySelector('.route-photo-count');
+        var photoLabel = note.querySelector('.route-photo-label');
+        note.querySelector('.route-photo-thumbnails').style.setProperty('--photo-count', photos.length);
         var photoIndex = 0;
         var touchStart;
         var swipeTime = 0;
@@ -1771,6 +1956,12 @@
             photoThumbnails[position].setAttribute('aria-pressed', String(active));
           });
         }
+        note.addEventListener('route-photo-reset', function () {
+          touchStart = null;
+          swipeTime = 0;
+          selectPhoto(0);
+        });
+        selectPhoto(0);
         photoThumbnails.forEach(function (button, index) {
           button.addEventListener('click', function () { selectPhoto(index); });
         });
@@ -1791,7 +1982,7 @@
           }
         }, { passive: true });
         photoFrame.addEventListener('touchcancel', function () { touchStart = null; }, { passive: true });
-      }
+      });
       var journeys = document.querySelector('.journeys');
       var dotAnimations = [];
       var dotTimers = [];
