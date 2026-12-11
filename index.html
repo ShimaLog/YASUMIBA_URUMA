@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VILLA YASUMIBA｜沖縄・うるま市の一棟貸し（最大6名）</title>
+  <title>YASUMIBA｜沖縄・うるま市の一棟貸し（最大6名）</title>
   <meta name="description" content="沖縄県うるま市の住宅街にある2階建ての一棟貸し。最大6名・寝室3部屋・駐車場無料。海中道路まで車20分。予約はBooking.comから。">
   <link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -13,7 +13,7 @@
   <link rel="alternate" hreflang="x-default" href="https://yasumiba-okinawa-uruma.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yasumiba-okinawa-uruma.com/">
-  <meta property="og:title" content="VILLA YASUMIBA｜沖縄・うるま市の一棟貸し（最大6名）">
+  <meta property="og:title" content="YASUMIBA｜沖縄・うるま市の一棟貸し（最大6名）">
   <meta property="og:description" content="沖縄県うるま市の住宅街にある2階建ての一棟貸し。最大6名・寝室3部屋・駐車場無料。海中道路まで車20分。予約はBooking.comから。">
   <meta property="og:image" content="https://yasumiba-okinawa-uruma.com/photos/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;500&amp;family=EB+Garamond:wght@400;500&amp;family=Noto+Sans+JP:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400&amp;family=EB+Garamond:wght@400&amp;family=Noto+Sans+JP:wght@400&amp;display=swap" rel="stylesheet">
   <style>
     :root {
       --base: #F8F5F0;
@@ -33,7 +33,7 @@
       --paper: #FFFDFC;
       --soft: rgba(230, 222, 212, 0.42);
       --serif: "Zen Old Mincho", serif;
-      --sans: "Noto Sans JP", sans-serif;
+      --sans: "Zen Old Mincho", "Noto Sans JP", serif;
       --en: "EB Garamond", "Times New Roman", serif;
     }
 
@@ -62,6 +62,7 @@
     h1, h2, h3, p, figure, blockquote { margin: 0; }
 
     h1, h2, h3 {
+      font-feature-settings: "palt" 1;
       word-break: normal;
       line-break: strict;
       overflow-wrap: normal;
@@ -75,8 +76,8 @@
 
     h2 {
       font-size: clamp(1.75rem, 2.9vw, 2.625rem);
-      font-weight: 500;
-      letter-spacing: 0.06em;
+      font-weight: 400;
+      letter-spacing: 0.08em;
       line-height: 1.6;
     }
 
@@ -91,7 +92,7 @@
     }
 
     h3 {
-      font-weight: 500;
+      font-weight: 400;
       line-height: 1.55;
     }
 
@@ -124,7 +125,7 @@
       font-size: 12px;
       font-weight: 400;
       font-feature-settings: "palt" 1;
-      letter-spacing: 0.24em;
+      letter-spacing: 0.14em;
       line-height: 1.45;
       text-transform: uppercase;
     }
@@ -148,7 +149,7 @@
       color: var(--ink);
       font-family: var(--sans);
       font-size: 14px;
-      font-weight: 500;
+      font-weight: 400;
       font-feature-settings: "palt" 1;
       letter-spacing: 0.12em;
       line-height: 1.35;
@@ -234,7 +235,7 @@
       font-family: var(--serif);
       font-size: 15px;
       font-weight: 400;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.08em;
       line-height: 1.6;
       text-align: center;
     }
@@ -259,7 +260,7 @@
 
     .two-col {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 0.88fr);
+      grid-template-columns: minmax(max-content, 1fr) minmax(0, 0.88fr);
       gap: clamp(34px, 6vw, 72px);
       align-items: center;
     }
@@ -294,7 +295,7 @@
       color: var(--accent);
       font-family: var(--sans);
       font-size: 14px;
-      font-weight: 500;
+      font-weight: 400;
       letter-spacing: 0.14em;
     }
 
@@ -482,11 +483,13 @@
       max-width: 700px;
     }
 
+    .section-title { font-weight: 400; }
+
     .space-title {
       font-family: var(--en);
       font-weight: 400;
       font-size: clamp(1.5rem, 2.6vw, 2.25rem);
-      letter-spacing: 0.32em;
+      letter-spacing: 0.14em;
       line-height: 1.5;
       text-transform: uppercase;
       word-break: normal;
@@ -539,7 +542,7 @@
 
     .access-list strong {
       color: var(--ink);
-      font-weight: 500;
+      font-weight: 400;
     }
 
     .map-wrap {
@@ -605,7 +608,7 @@
       color: #fff;
       font-family: var(--en);
       font-size: 13px;
-      letter-spacing: .16em;
+      letter-spacing: 0.14em;
       line-height: 1;
       transition: color 200ms ease, background-color 200ms ease;
     }
@@ -699,9 +702,9 @@
       color: var(--ink);
       font-family: var(--en);
       font-size: 14px;
-      font-weight: 500;
+      font-weight: 400;
       font-feature-settings: "palt" 1;
-      letter-spacing: 0.24em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
     }
 
@@ -803,7 +806,7 @@
 
       .space-title {
         font-size: 1.375rem;
-        letter-spacing: 0.24em;
+        letter-spacing: 0.14em;
       }
 
       .map-wrap,
@@ -832,7 +835,7 @@
       padding: 18px 0;
       border-block: 1px solid var(--line);
       color: var(--ink);
-      font-family: var(--serif);
+      font-family: var(--serif); font-weight: 400;
       font-size: 15px;
       letter-spacing: .12em;
       text-align: center;
@@ -877,7 +880,7 @@
     .gallery-photo { flex: 0 0 auto; height: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; cursor: pointer; scroll-snap-align: start; }
     .gallery-photo img { height: 100%; width: auto; max-width: none; }
     .sleeping { margin-top: 40px; }
-    .sleeping h3 { color: var(--ink); font-family: var(--serif); font-size: 18px; }
+    .sleeping h3 { color: var(--ink); font-family: var(--serif); font-weight: 400; font-size: 18px; }
     .sleeping-list { margin: 18px 0 0; border-top: 1px solid var(--line); }
     .sleeping-list > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
     .sleeping-note { margin-top: 16px; max-width: none; font-size: 12px; color: var(--brown); }
@@ -932,18 +935,18 @@
     .journeys { margin-top: 48px; }
     .journey { margin-top: 24px; min-width: 0; }
     .journey + .journey { margin-top: 32px; }
-    .journey-title { margin: 0; font-weight: 500; line-height: 1.55; color: var(--ink); font-family: var(--sans); font-size: 14px; letter-spacing: .12em; }
+    .journey-title { margin: 0; font-weight: 400; line-height: 1.55; color: var(--ink); font-family: var(--sans); font-size: 14px; letter-spacing: .12em; }
     .journey-stations { display: grid; grid-template-columns: repeat(var(--stations), minmax(0, 1fr)); margin-top: 12px; }
     .station { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; min-height: 44px; padding: 0 2px; border: 0; border-radius: 0; background: transparent; color: var(--ink); cursor: pointer; }
     .station:not(:last-child)::after { content: ""; position: absolute; top: 32.75px; left: 50%; width: 100%; border-top: 1.5px solid var(--ink); }
-    .station-time { font-family: var(--en); font-size: 15px; font-weight: 500; line-height: 20px; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .station-time { font-family: var(--en); font-size: 15px; font-weight: 400; line-height: 20px; color: var(--accent); font-variant-numeric: tabular-nums; }
     .station-dot { position: relative; z-index: 1; flex-shrink: 0; width: 11px; height: 11px; margin: 8px 0; border: 1px solid var(--ink); border-radius: 50%; background: var(--paper); }
     .station[aria-expanded="true"] .station-dot { background: var(--ink); }
-    .station-name { font-family: var(--serif); font-size: 16px; font-weight: 500; line-height: 1.6; letter-spacing: 0; text-align: center; word-break: normal; overflow-wrap: normal; line-break: strict; }
+    .station-name { font-family: var(--serif); font-size: 16px; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-align: center; word-break: normal; overflow-wrap: normal; line-break: strict; }
     .journeys-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
     .journeys-heading .route-time { font-size: 13px; }
     .journeys-hint { font-size: 13px; color: var(--brown); }
-    .journeys-islands { margin: 36px 0 16px; font-family: var(--serif); font-size: 18px; font-weight: 500; color: var(--ink); }
+    .journeys-islands { margin: 36px 0 16px; font-family: var(--serif); font-size: 18px; font-weight: 400; color: var(--ink); }
     .journeys-islands + .journey { margin-top: 0; }
     .station-name { text-decoration: underline dotted; text-underline-offset: 4px; text-decoration-color: var(--brown); }
     .station[aria-expanded="true"] .station-name { text-decoration: underline solid; text-decoration-color: var(--ink); }
@@ -990,7 +993,7 @@
     }
     .section.access .access-details .guest-notes li + li { margin-top: 0; }
     @media (min-width: 921px) {
-      .section.access .access-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .section.access .access-top { grid-template-columns: minmax(max-content, 1fr) minmax(0, 1fr); }
       .section.access .access-card { min-height: 420px; }
       .section.access .map-wrap { position: relative; min-height: 420px; }
       .section.access .map-wrap iframe { position: absolute; inset: 0; height: 100%; min-height: 0; }
@@ -1032,12 +1035,12 @@
     .current-month { position: absolute; top: -24px; left: 50%; transform: translateX(-50%); white-space: nowrap; color: var(--accent); font-size: 12px; letter-spacing: 0; }
     .events-panel { margin-top: 28px; max-width: 720px; }
     .event + .event { margin-top: 24px; }
-    .event h3 { color: var(--ink); font-family: var(--serif); font-size: 16px; }
+    .event h3 { color: var(--ink); font-family: var(--serif); font-weight: 400; font-size: 16px; }
     .event p { max-width: none; color: var(--brown); font-size: 13px; }
     .events-note { margin-top: 28px; max-width: none; color: var(--brown); font-size: 12px; }
     .faq-list { max-width: 720px; margin-top: 32px; border-top: 1px solid var(--line); }
     .faq details { border-bottom: 1px solid var(--line); }
-    .faq summary { position: relative; min-height: 44px; padding: 18px 32px 18px 0; color: var(--ink); font-family: var(--serif); font-size: 16px; list-style: none; cursor: pointer; }
+    .faq summary { position: relative; min-height: 44px; padding: 18px 32px 18px 0; color: var(--ink); font-family: var(--serif); font-weight: 400; font-size: 16px; list-style: none; cursor: pointer; }
     .faq summary::-webkit-details-marker { display: none; }
     .faq summary::marker { content: ""; }
     .faq summary::after { content: "＋"; position: absolute; top: 18px; right: 0; color: var(--brown); }
@@ -1046,7 +1049,7 @@
     @media (max-width: 920px) { .journeys { margin-top: 40px; } }
     @media (max-width: 640px) {
       .journey + .journey { margin-top: 28px; }
-      .journey-stations[style="--stations: 4"] .station-name { font-size: 14px; font-weight: 500; }
+      .journey-stations[style="--stations: 4"] .station-name { font-size: 14px; font-weight: 400; }
       .events-tabs { display: flex; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; }
       .events-tabs::-webkit-scrollbar { display: none; }
       .events-tabs button { flex: 0 0 60px; }
@@ -1071,7 +1074,7 @@
 {
   "@context": "https://schema.org",
   "@type": "LodgingBusiness",
-  "name": "VILLA YASUMIBA Okinawa Uruma",
+  "name": "YASUMIBA Okinawa Uruma",
   "url": "https://yasumiba-okinawa-uruma.com/",
   "image": "https://yasumiba-okinawa-uruma.com/photos/og-image.jpg",
   "address": {
@@ -1120,8 +1123,8 @@
         <img data-src="photos/spots/hero-04-kanehisa-beach.jpg" alt="">
       </div>
       <div class="hero-inner">
-        <p class="kicker">VILLA YASUMIBA OKINAWA URUMA</p>
-        <h1><span class="np">東海岸には</span><br class="pc"><span class="np">あなたが知らない</span><br class="pc"><span class="np">沖縄がある</span><br class="pc"></h1>
+        <p class="kicker">YASUMIBA OKINAWA URUMA</p>
+        <h1><span class="np">沖縄県民もしらない</span><br class="pc"><span class="np">うるまの魅力</span></h1>
         <div class="hero-actions">
           <a class="button cta" data-cta="hero" href="https://www.booking.com/hotel/jp/yasumiba.ja.html" target="_blank" rel="noopener">空き日程を確認する</a>
         </div>
@@ -1449,7 +1452,7 @@
           </div>
           <div class="media-col map-wrap">
             <!-- Googleマップ埋め込み（iframeで地図表示） -->
-            <iframe title="VILLA YASUMIBA Okinawa Uruma Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4854.790297042546!2d127.84717087638957!3d26.36649118334901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e50fec333685b3%3A0x4d25de5020dd9fa2!2sYASUMIBA%20Okinawa%20Uruma!5e1!3m2!1sja!2sjp!4v1780394399318!5m2!1sja!2sjp"></iframe>
+            <iframe title="YASUMIBA Okinawa Uruma Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4854.790297042546!2d127.84717087638957!3d26.36649118334901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e50fec333685b3%3A0x4d25de5020dd9fa2!2sYASUMIBA%20Okinawa%20Uruma!5e1!3m2!1sja!2sjp!4v1780394399318!5m2!1sja!2sjp"></iframe>
           </div>
         </div>
         <div class="access-details">
@@ -1490,17 +1493,17 @@
 
     <section class="final-cta">
       <div class="section-inner">
-        <h2>VILLA YASUMIBA</h2>
+        <h2>YASUMIBA</h2>
         <a class="button cta dark" data-cta="final" href="https://www.booking.com/hotel/jp/yasumiba.ja.html" target="_blank" rel="noopener">Booking.com で空き日程を確認する</a>
         <p><span class="wb">料金は</span><span class="wb">時期により</span><span class="wb">変動します。</span><span class="wb">最新の</span><span class="wb">空き状況は</span><span class="wb">Booking.comより</span><span class="wb">ご確認ください。</span></p>
       </div>
     </section>
     <footer class="site-footer">
-      <p class="footer-name">VILLA YASUMIBA Okinawa Uruma</p>
+      <p class="footer-name">YASUMIBA Okinawa Uruma</p>
       <p>〒904-2221 沖縄県うるま市平良川306-9</p>
       <p class="footer-analytics"><span class="wb">このサイトは、</span><span class="wb">閲覧状況を</span><span class="wb">知るために</span><span class="wb"> Google アナリティクスを</span><span class="wb">使い、</span><span class="wb">Cookie で</span><span class="wb">情報を</span><span class="wb">集めています。</span><br><a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google によるデータの使用について</a></p>
       <a class="footer-language" href="en/" lang="en" hreflang="en">English</a>
-      <p class="footer-copy">© VILLA YASUMIBA Okinawa Uruma</p>
+      <p class="footer-copy">© YASUMIBA Okinawa Uruma</p>
     </footer>
   </div><!-- .lp-wrapper -->
 
