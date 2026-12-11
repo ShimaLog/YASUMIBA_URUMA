@@ -824,6 +824,9 @@
       }
     }
 
+    .area-lead { margin: 24px 0 34px; }
+    .area .area-lead,
+    .area .journey-description { contain: inline-size; }
     .neighborhood { margin-top: 34px; }
     .neighborhood .route-time { font-size: 13px; }
     .sleeping-list > div {
@@ -1147,22 +1150,12 @@
       </div>
     </section>
 
-    <section class="peek" aria-label="Photos of the house">
-      <div class="peek-inner">
-        <div class="peek-grid">
-          <button type="button" class="peek-item" data-tab="0"><img src="../photos/gallery/living-01.jpg" alt="" decoding="async"><span>Living</span></button>
-          <button type="button" class="peek-item" data-tab="1"><img src="../photos/gallery/bedroom-01.jpg" alt="" decoding="async"><span>Bedrooms</span></button>
-          <button type="button" class="peek-item" data-tab="2"><img src="../photos/gallery/kids-01.jpg" alt="" decoding="async"><span>Kids' room</span></button>
-          <button type="button" class="peek-item" data-tab="3"><img src="../photos/gallery/kitchen-01.jpg" alt="" decoding="async"><span>Kitchen</span></button>
-        </div>
-        <a class="peek-link" href="#gallery">See all 19 photos</a>
-      </div>
-    </section>
 
     <section class="section area">
       <div class="section-inner two-col">
         <div class="text-col">
           <h2 class="section-title">An Okinawa you didn't expect</h2>
+          <p class="section-copy area-lead">Most of Okinawa's well-known sights are on the west side of the main island. Uruma, on the east coast, still keeps its old traditions, culture and nature. Supermarkets and restaurants are within a 10-minute walk, so daily life is easy. YASUMIBA is a house in a residential neighborhood of Uruma.</p>
           <div class="neighborhood">
             <h3 class="route-time">Around the house</h3>
             <p class="route-note">Restaurants and a supermarket within a 10-minute walk</p>
@@ -1182,12 +1175,12 @@
                 <button type="button" class="station" aria-expanded="false" aria-controls="journey-0-2"><span class="station-time">30 min</span><span class="station-dot" aria-hidden="true"></span><span class="station-name">Bullfighting arena</span></button>
               </div>
               <div class="journey-description" aria-live="polite">
-                <p class="route-note" id="journey-0-0">A farmers' market selling vegetables and seafood from Uruma, with a small diner.</p>
-                <p class="route-note" id="journey-0-1" hidden>A UNESCO World Heritage castle site.</p>
-                <p class="route-note" id="journey-0-2" hidden>The bullfighting arena at Uruma Ishikawa Multipurpose Dome. Dates are listed in the events below.</p>
+                <p class="route-note" id="journey-0-0">A farmers' market selling mostly Uruma-grown vegetables, fruit, fish and meat. If you're cooking in the house kitchen, shop here. There is also a diner and a food court.</p>
+                <p class="route-note" id="journey-0-1" hidden>A UNESCO World Heritage castle site. Its lord, Amawari, is said to have challenged the royal government in Shuri and fallen in 1458. Since 2000, junior and senior high school students from Uruma have performed his story on stage in "Kimutaka no Amawari."</p>
+                <p class="route-note" id="journey-0-2" hidden>Uruma has declared itself a "town of bullfighting." Local bullfighting associations also hold their tournaments at this dome. Dates are listed in the events below.</p>
               </div>
             </div>
-            <h3 class="journeys-islands">Islands of Uruma</h3>
+            <h3 class="journeys-islands">Islands by car and by boat</h3>
             <div class="journey">
               <h4 class="journey-title">Islands you can drive to</h4>
               <div class="journey-stations" style="--stations: 4">
@@ -1198,7 +1191,7 @@
               </div>
               <div class="journey-description" aria-live="polite">
                 <div class="route-note" id="journey-1-0">
-                  <p>A 4.7 km road built over the sea, from the Yokatsu Peninsula to Henza Island.</p>
+                  <p>A 4.7 km road built over the sea, from the Yokatsu Peninsula to Henza Island. Before it was built, people walked across at low tide and took a ferry boat at high tide. Locals called this "Suukaa-watai."</p>
                   <div class="route-photos">
                     <img src="../photos/spots/kaichu-road-drive.jpg" alt="Kaichu Road" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="false">
                     <img src="../photos/spots/kaichu-road-tower.jpg" alt="Kaichu Road at dusk" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
@@ -1223,7 +1216,7 @@
                   <div class="route-photo-label">Kaichu Road</div>
                 </div>
                 <div class="route-note" id="journey-1-1" hidden>
-                  <p>An island linked by a bridge beyond Kaichu Road, with a village of red-tiled roofs and stone walls.</p>
+                  <p>An island where Amamichu and Shirumichu, the gods said to have created Ryukyu, are said to have lived. Red-tiled roofs and stone walls remain in its two villages, Hama and Higa. In the 6th and 8th months of the lunar calendar, Hama village holds the Shinugu festival to pray for safety at sea.</p>
                   <div class="route-photos">
                     <img src="../photos/spots/hamahiga-kanehisa-1.jpg" alt="Kanehisa Beach" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="false">
                     <img src="../photos/spots/hamahiga-kanehisa-3.jpg" alt="Kanehisa Beach" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
@@ -1244,7 +1237,7 @@
                   <div class="route-photo-label">Kanehisa Beach</div>
                 </div>
                 <div class="route-note" id="journey-1-2" hidden>
-                  <p>A lookout on Miyagi Island, on the grounds of the Nuchi Masu salt factory. "Banta" means cliff in the Okinawan language.</p>
+                  <p>A lookout on Miyagi Island, on the grounds of the Nuchi Masu salt factory. "Banta" means cliff in the Okinawan language. At the factory next door, you can watch for free as seawater is turned into mist to make salt.</p>
                   <div class="route-photos">
                     <img src="../photos/spots/nuchimasu-cafe.jpg" alt="Nuchi Masu Café" width="1200" height="800" loading="lazy" decoding="async" aria-hidden="false">
                     <img src="../photos/spots/miyagi-nuchimasu-view-2611.jpg" alt="View from the café" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
@@ -1264,7 +1257,7 @@
                   </div>
                   <div class="route-photo-label">Nuchi Masu Café</div>
                 </div>
-                <p class="route-note" id="journey-1-3" hidden>An island linked to Miyagi Island by the Ikei Bridge.</p>
+                <p class="route-note" id="journey-1-3" hidden>An island linked to Miyagi Island by the Ikei Bridge. There is no supermarket or convenience store; a community store founded with islanders' own money about 100 years ago supports daily life. It also sells flour from wheat grown on the island.</p>
               </div>
             </div>
             <div class="journey">
@@ -1275,11 +1268,11 @@
               </div>
               <div class="journey-description" aria-live="polite">
                 <div class="route-note" id="journey-2-0">
-                  <p>The port for boats to Tsuken Island.</p>
+                  <p>The port for boats to Tsuken Island. Heshikiya, the village around the port, has carried on Heshikiya Eisa, one of the oldest eisa dances in Okinawa.</p>
                   <img src="../photos/spots/heshikiya-ferry.jpg" alt="Inside the high-speed boat to Tsuken Island" width="1200" height="800" loading="lazy" decoding="async">
                 </div>
                 <div class="route-note" id="journey-2-1" hidden>
-                  <p>30 min by ferry or 15 min by high-speed boat from Heshikiya Port.</p>
+                  <p>Known as "Carrot Island" because most of its fields grow carrots. Carrot season is February to May. Carrots grown here become as sweet as fruit, and the freshly squeezed 100% juice is excellent. If the timing is right, you may find them at Uruma Marché, shops on the island, or Kamiya-so. Yajiri Beach in the north is about 2.5 km from the port, through houses and carrot fields. 30 min by ferry or 15 min by high-speed boat from Heshikiya Port.</p>
                   <img src="../photos/spots/tsuken.jpg" alt="A beach on Tsuken Island" width="1200" height="800" loading="lazy" decoding="async">
                 </div>
               </div>
@@ -1325,7 +1318,7 @@
         <div class="events-panel" role="tabpanel" id="events-panel-4" aria-labelledby="events-tab-4" tabindex="0" hidden>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-5" aria-labelledby="events-tab-5" tabindex="0" hidden>
-          <article class="event"><h3>Spring All-Island Bullfighting Tournament</h3><p>May 10 in 2026</p><p>Ishikawa Multipurpose Dome (30 min by car)</p></article>
+          <article class="event"><h3>Spring All-Island Bullfighting Tournament</h3><p>May 10 in 2026 (2027 dates not yet announced)</p><p>Ishikawa Multipurpose Dome (30 min by car)</p></article>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-6" aria-labelledby="events-tab-6" tabindex="0" hidden>
         </div>
@@ -1334,16 +1327,16 @@
         <div class="events-panel" role="tabpanel" id="events-panel-8" aria-labelledby="events-tab-8" tabindex="0" hidden>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-9" aria-labelledby="events-tab-9" tabindex="0" hidden>
-          <article class="event"><h3>Uruma Eisa Festival</h3><p>Sep 19 and 20 in 2026</p><p>Prefectural Route 75 (Agena intersection to Ryukyu Bank Gushikawa branch)</p></article>
+          <article class="event"><h3>Uruma Eisa Festival</h3><p>Sep 19 and 20 in 2026 (2027 dates not yet announced)</p><p>Prefectural Route 75 (Agena intersection to Ryukyu Bank Gushikawa branch)</p></article>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-10" aria-labelledby="events-tab-10" tabindex="0" hidden>
-          <article class="event"><h3>All-Island Lion Dance Festival</h3><p>Oct 10 and 11 in 2026</p><p>Katsuren Castle Ruins (15 min by car)</p></article>
-          <article class="event"><h3>Ishikawa Harii Boat Race</h3><p>Oct 18 in 2026</p><p>Around Ishikawa fishing port</p></article>
-          <article class="event"><h3>Okinawa Bullfighting</h3><p>Oct 17 in 2026</p><p>Ishikawa Multipurpose Dome (30 min by car)</p></article>
+          <article class="event"><h3>All-Island Lion Dance Festival</h3><p>Oct 11 in 2026 (2027 dates not yet announced)</p><p>Katsuren Castle Ruins (15 min by car)</p></article>
+          <article class="event"><h3>Ishikawa Harii Boat Race</h3><p>Oct 18 in 2026 (2027 dates not yet announced)</p><p>Around Ishikawa fishing port</p></article>
+          <article class="event"><h3>Okinawa Bullfighting</h3><p>Oct 17 in 2026 (2027 dates not yet announced)</p><p>Ishikawa Multipurpose Dome (30 min by car)</p></article>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-11" aria-labelledby="events-tab-11" tabindex="0" hidden>
-          <article class="event"><h3>Autumn All-Island Bullfighting Tournament</h3><p>Nov 9 in 2025</p><p>Ishikawa Multipurpose Dome (30 min by car)</p></article>
-          <article class="event"><h3>Okinawa Bullfighting</h3><p>Nov 14 in 2026</p><p>Ishikawa Multipurpose Dome (30 min by car)</p></article>
+          <article class="event"><h3>Autumn All-Island Bullfighting Tournament</h3><p>Nov 8 in 2026 (2027 dates not yet announced)</p><p>Ishikawa Multipurpose Dome (30 min by car)</p></article>
+          <article class="event"><h3>Okinawa Bullfighting</h3><p>Nov 14 in 2026 (2027 dates not yet announced)</p><p>Ishikawa Multipurpose Dome (30 min by car)</p></article>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-12" aria-labelledby="events-tab-12" tabindex="0" hidden>
           <article class="event"><h3>Okinawa Bullfighting</h3><p>Dec 27 in 2026</p><p>Ishikawa Multipurpose Dome (30 min by car)</p></article>
@@ -1355,8 +1348,7 @@
     <section class="section space" id="gallery">
       <div class="section-inner">
         <div class="space-head">
-          <h2 class="section-title space-title" lang="en">Bigger on the inside</h2>
-          <p class="space-title-ja">Bigger inside than it looks from outside</p>
+          <h2 class="section-title space-title" lang="en">Live like a local, explore a deeper Okinawa</h2>
           <p class="section-copy">A living room, kitchen, three bedrooms and a bathroom for up to 6 guests. The house is newly fitted out, with cooking equipment and board games.</p>
         </div>
         <div class="space-summary"><span class="nowrap">Entire house ·</span> <span class="nowrap">Up to 6 guests ·</span> <span class="nowrap">3 bedrooms ·</span> <span class="nowrap">7 beds ·</span> <span class="nowrap">1 bath ·</span> <span class="nowrap">90 m²</span></div>
@@ -1387,7 +1379,6 @@
             <div><dt>Futons</dt><dd>4</dd></div>
             <div><dt>Sofa bed</dt><dd>1</dd></div>
           </dl>
-          <p class="sleeping-note">For 6 or more guests, an extra charge of 2,000 yen per person applies (from the property's rules on Booking.com).</p>
         </div>
       </div>
     </section>
@@ -1482,7 +1473,7 @@
       <div class="section-inner">
         <h2 id="faq-title" class="section-title">FAQ</h2>
         <div class="faq-list">
-          <details><summary>How many guests can stay?</summary><p>Up to 6 guests. For 6 or more guests, an extra charge of 2,000 yen per person applies (from the property's rules on Booking.com).</p></details>
+          <details><summary>How many guests can stay?</summary><p>Up to 6 guests.</p></details>
           <details><summary>What beds are there?</summary><p>2 single beds, 4 futons and 1 sofa bed, in 3 bedrooms.</p></details>
           <details><summary>Is there parking?</summary><p>Free parking for 2 regular cars and up to 3 kei cars.</p></details>
           <details><summary>What are the check-in and check-out times?</summary><p>Check-in is from 4:00 to 10:00 pm. Check-out is by 10:00 am.</p></details>

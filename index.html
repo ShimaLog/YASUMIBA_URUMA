@@ -485,20 +485,6 @@
 
     .section-title { font-weight: 400; }
 
-    .space-title {
-      font-family: var(--en);
-      font-weight: 400;
-      font-size: clamp(1.5rem, 2.6vw, 2.25rem);
-      letter-spacing: 0.14em;
-      line-height: 1.5;
-      text-transform: uppercase;
-      word-break: normal;
-      overflow-wrap: normal;
-      hyphens: none;
-      color: var(--ink);
-      font-feature-settings: normal;
-    }
-
     .space-title-ja {
       margin-top: 14px;
       font-family: var(--serif);
@@ -804,11 +790,6 @@
         font-size: 1rem;
       }
 
-      .space-title {
-        font-size: 1.375rem;
-        letter-spacing: 0.14em;
-      }
-
       .map-wrap,
       .map-wrap iframe {
         min-height: 350px;
@@ -820,6 +801,9 @@
       }
     }
 
+    .area-lead { margin: 24px 0 34px; }
+    .area .area-lead,
+    .area .journey-description { contain: inline-size; }
     .neighborhood { margin-top: 34px; }
     .neighborhood .route-time { font-size: 13px; }
     .sleeping-list > div {
@@ -1140,22 +1124,12 @@
       </div>
     </section>
 
-    <section class="peek" aria-label="宿の写真">
-      <div class="peek-inner">
-        <div class="peek-grid">
-          <button type="button" class="peek-item" data-tab="0"><img src="photos/gallery/living-01.jpg" alt="" decoding="async"><span>リビング</span></button>
-          <button type="button" class="peek-item" data-tab="1"><img src="photos/gallery/bedroom-01.jpg" alt="" decoding="async"><span>寝室</span></button>
-          <button type="button" class="peek-item" data-tab="2"><img src="photos/gallery/kids-01.jpg" alt="" decoding="async"><span>子ども部屋</span></button>
-          <button type="button" class="peek-item" data-tab="3"><img src="photos/gallery/kitchen-01.jpg" alt="" decoding="async"><span>キッチン</span></button>
-        </div>
-        <a class="peek-link" href="#gallery">写真をすべて見る（19枚）</a>
-      </div>
-    </section>
 
     <section class="section area">
       <div class="section-inner two-col">
         <div class="text-col">
           <h2 class="section-title"><span class="np">こんな沖縄が</span><span class="np">あったのか</span></h2>
+          <p class="section-copy area-lead"><span class="wb">本島の観光地の多くは</span><span class="wb">西側です。</span><span class="wb">一方で東海岸のうるまには</span><span class="wb">昔ながらの伝統や文化と</span><span class="wb">自然が残っています。</span><span class="wb">歩いて10分の範囲に</span><span class="wb">スーパーと飲食店があり、</span><span class="wb">生活にも不自由しません。</span><span class="wb">YASUMIBA は</span><span class="wb">うるま市の住宅街にある</span><span class="wb">一軒家です。</span></p>
           <div class="neighborhood">
             <h3 class="route-time">宿のまわり</h3>
             <p class="route-note"><span class="wb">徒歩10分圏内に</span><span class="wb">飲食店と</span><span class="wb">スーパーあり</span></p>
@@ -1175,12 +1149,12 @@
                 <button type="button" class="station" aria-expanded="false" aria-controls="journey-0-2"><span class="station-time">30分</span><span class="station-dot" aria-hidden="true"></span><span class="station-name">闘牛場</span></button>
               </div>
               <div class="journey-description" aria-live="polite">
-                <p class="route-note" id="journey-0-0"><span class="wb">うるま市で</span><span class="wb">とれた</span><span class="wb">野菜や</span><span class="wb">魚介が</span><span class="wb">並ぶ</span><span class="wb">直売所。</span><span class="wb">食堂も</span><span class="wb">あります。</span></p>
-                <p class="route-note" id="journey-0-1" hidden><span class="wb">世界遺産の</span><span class="wb">城跡。</span></p>
-                <p class="route-note" id="journey-0-2" hidden><span class="wb">うるま市</span><span class="wb">石川多目的ドームの</span><span class="wb">闘牛場。</span><span class="wb">開催日は</span><span class="wb">下の行事に</span><span class="wb">載せています。</span></p>
+                <p class="route-note" id="journey-0-0"><span class="wb">うるま市産を中心に</span><span class="wb">野菜や果物、</span><span class="wb">魚、</span><span class="wb">肉が並ぶ直売所。</span><span class="wb">宿のキッチンで</span><span class="wb">料理するなら、</span><span class="wb">買い出しはここで。</span><span class="wb">食堂とフードコートも</span><span class="wb">あります。</span></p>
+                <p class="route-note" id="journey-0-1" hidden><span class="wb">世界遺産の城跡。</span><span class="wb">城主の阿麻和利は</span><span class="wb">首里の王府に挑み、</span><span class="wb">1458年に</span><span class="wb">滅びたと伝わります。</span><span class="wb">その物語を描いた</span><span class="wb">舞台「肝高の阿麻和利」を、</span><span class="wb">2000年から</span><span class="wb">市内の中高生が</span><span class="wb">演じ続けています。</span></p>
+                <p class="route-note" id="journey-0-2" hidden><span class="wb">うるま市は</span><span class="wb">「闘牛のまち」を</span><span class="wb">宣言しています。</span><span class="wb">地区の闘牛組合が開く</span><span class="wb">大会も</span><span class="wb">このドームが会場です。</span><span class="wb">開催日は</span><span class="wb">下の行事に記載。</span></p>
               </div>
             </div>
-            <h3 class="journeys-islands">うるま市の魅力的な離島</h3>
+            <h3 class="journeys-islands">車と船で行ける離島</h3>
             <div class="journey">
               <h4 class="journey-title">車で行ける離島</h4>
               <div class="journey-stations" style="--stations: 4">
@@ -1191,7 +1165,7 @@
               </div>
               <div class="journey-description" aria-live="polite">
                 <div class="route-note" id="journey-1-0">
-                  <p><span class="wb">与勝半島から</span><span class="wb">平安座島まで、</span><span class="wb">海の上を</span><span class="nowrap">4.7km走る道路。</span></p>
+                  <p><span class="wb">与勝半島から</span><span class="wb">平安座島まで、</span><span class="wb">海の上を</span><span class="wb">4.7km走る道路。</span><span class="wb">道ができる前は</span><span class="wb">潮が引くと歩いて渡り、</span><span class="wb">満ちると</span><span class="wb">渡し船を使っていました。</span><span class="wb">地元ではこれを</span><span class="wb">「潮川渡い（スーカーワタイ）」と</span><span class="wb">呼んだそうです。</span></p>
                   <div class="route-photos">
                     <img src="photos/spots/kaichu-road-drive.jpg" alt="海中道路" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="false">
                     <img src="photos/spots/kaichu-road-tower.jpg" alt="夕暮れの海中道路" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
@@ -1216,7 +1190,7 @@
                   <div class="route-photo-label">海中道路</div>
                 </div>
                 <div class="route-note" id="journey-1-1" hidden>
-                  <p><span class="wb">海中道路の先に</span><span class="wb">橋でつながる島。</span><span class="wb">赤瓦と</span><span class="wb">石垣の集落が</span><span class="wb">残っています。</span></p>
+                  <p><span class="wb">琉球をつくった神</span><span class="wb">アマミチューと</span><span class="wb">シルミチューが</span><span class="wb">暮らしたと伝わる島。</span><span class="wb">浜と比嘉の</span><span class="wb">2つの集落には</span><span class="wb">赤瓦と石垣が</span><span class="wb">残っています。</span><span class="wb">旧暦の6月と8月には、</span><span class="wb">浜の集落で</span><span class="wb">海の安全を祈る</span><span class="wb">シヌグ祭りが行われます。</span></p>
                   <div class="route-photos">
                     <img src="photos/spots/hamahiga-kanehisa-1.jpg" alt="兼久ビーチ" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="false">
                     <img src="photos/spots/hamahiga-kanehisa-3.jpg" alt="兼久ビーチ" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
@@ -1237,7 +1211,7 @@
                   <div class="route-photo-label">兼久ビーチ</div>
                 </div>
                 <div class="route-note" id="journey-1-2" hidden>
-                  <p><span class="wb">宮城島の</span><span class="wb">「ぬちまーす</span><span class="wb">観光製塩</span><span class="wb">ファクトリー」の</span><span class="wb">敷地にある</span><span class="wb">展望台。</span><span class="wb">バンタは</span><span class="wb">沖縄の言葉で</span><span class="wb">崖のことです。</span></p>
+                  <p><span class="wb">宮城島の</span><span class="wb">「ぬちまーす観光製塩ファクトリー」の</span><span class="wb">敷地にある展望台。</span><span class="wb">バンタは</span><span class="wb">沖縄の言葉で</span><span class="wb">崖のことです。</span><span class="wb">隣の工場では、</span><span class="wb">海水を霧にして</span><span class="wb">塩を作る様子を</span><span class="wb">無料で見学できます。</span></p>
                   <div class="route-photos">
                     <img src="photos/spots/nuchimasu-cafe.jpg" alt="ぬちまーすカフェ" width="1200" height="800" loading="lazy" decoding="async" aria-hidden="false">
                     <img src="photos/spots/miyagi-nuchimasu-view-2611.jpg" alt="カフェからの景色" width="1600" height="1066" loading="lazy" decoding="async" aria-hidden="true" inert>
@@ -1257,7 +1231,7 @@
                   </div>
                   <div class="route-photo-label">ぬちまーすカフェ</div>
                 </div>
-                <p class="route-note" id="journey-1-3" hidden><span class="wb">宮城島と</span><span class="wb">伊計大橋で</span><span class="wb">つながる島。</span></p>
+                <p class="route-note" id="journey-1-3" hidden><span class="wb">宮城島と</span><span class="wb">伊計大橋でつながる島。</span><span class="wb">島にスーパーや</span><span class="wb">コンビニはなく、</span><span class="wb">100年ほど前に</span><span class="wb">島の人たちが出資して作った</span><span class="wb">共同売店が</span><span class="wb">暮らしを支えています。</span><span class="wb">島で育てた</span><span class="wb">小麦の粉も</span><span class="wb">ここで売っています。</span></p>
               </div>
             </div>
             <div class="journey">
@@ -1268,11 +1242,11 @@
               </div>
               <div class="journey-description" aria-live="polite">
                 <div class="route-note" id="journey-2-0">
-                  <p><span class="wb">津堅島へ渡る</span><span class="wb">船が出る港。</span></p>
+                  <p><span class="wb">津堅島へ渡る</span><span class="wb">船が出る港。</span><span class="wb">港のある平敷屋は、</span><span class="wb">県内で最も古い</span><span class="wb">エイサーの一つ</span><span class="wb">「平敷屋エイサー」を</span><span class="wb">受け継いできた集落です。</span></p>
                   <img src="photos/spots/heshikiya-ferry.jpg" alt="津堅島へ向かう高速船の船内" width="1200" height="800" loading="lazy" decoding="async">
                 </div>
                 <div class="route-note" id="journey-2-1" hidden>
-                  <p><span class="wb">平敷屋港から</span><span class="wb">フェリーで30分、</span><span class="wb">高速船で15分</span></p>
+                  <p><span class="wb">畑の多くが</span><span class="wb">にんじん畑で</span><span class="wb">「キャロットアイランド」と</span><span class="wb">呼ばれる島。</span><span class="wb">旬は2〜5月です。</span><span class="wb">この島で育った</span><span class="wb">にんじんは</span><span class="wb">フルーツ並みの糖度になります。</span><span class="wb">生搾り100%の</span><span class="wb">ジュースは絶品。</span><span class="wb">時期が合えば、</span><span class="wb">うるマルシェや</span><span class="wb">島の商店、</span><span class="wb">神谷荘で買えるかも。</span><span class="wb">港から北の</span><span class="wb">ヤジリ浜までは</span><span class="wb">約2.5km。</span><span class="wb">民家とにんじん畑の間を</span><span class="wb">抜けていきます。</span><span class="wb">平敷屋港から</span><span class="wb">フェリーで30分、</span><span class="wb">高速船で15分。</span></p>
                   <img src="photos/spots/tsuken.jpg" alt="津堅島の浜" width="1200" height="800" loading="lazy" decoding="async">
                 </div>
               </div>
@@ -1318,7 +1292,7 @@
         <div class="events-panel" role="tabpanel" id="events-panel-4" aria-labelledby="events-tab-4" tabindex="0" hidden>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-5" aria-labelledby="events-tab-5" tabindex="0" hidden>
-          <article class="event"><h3><span class="wb">春の</span><span class="wb">全島闘牛大会</span></h3><p><span class="wb">2026年は5月10日</span></p><p><span class="wb">石川多目的ドーム闘牛場</span><span class="wb">（宿から車30分）</span></p></article>
+          <article class="event"><h3><span class="wb">春の</span><span class="wb">全島闘牛大会</span></h3><p><span class="wb">2026年は5月10日</span><span class="wb">（2027年は未発表）</span></p><p><span class="wb">石川多目的ドーム闘牛場</span><span class="wb">（宿から車30分）</span></p></article>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-6" aria-labelledby="events-tab-6" tabindex="0" hidden>
         </div>
@@ -1327,16 +1301,16 @@
         <div class="events-panel" role="tabpanel" id="events-panel-8" aria-labelledby="events-tab-8" tabindex="0" hidden>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-9" aria-labelledby="events-tab-9" tabindex="0" hidden>
-          <article class="event"><h3><span class="wb">うるま市</span><span class="wb">エイサーまつり</span></h3><p><span class="wb">2026年は9月19日・20日</span></p><p><span class="wb">県道75号線</span><span class="wb">（安慶名十字路〜</span><span class="wb">琉球銀行具志川支店）</span></p></article>
+          <article class="event"><h3><span class="wb">うるま市</span><span class="wb">エイサーまつり</span></h3><p><span class="wb">2026年は9月19日・20日</span><span class="wb">（2027年は未発表）</span></p><p><span class="wb">県道75号線</span><span class="wb">（安慶名十字路〜</span><span class="wb">琉球銀行具志川支店）</span></p></article>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-10" aria-labelledby="events-tab-10" tabindex="0" hidden>
-          <article class="event"><h3><span class="wb">全島獅子舞</span><span class="wb">フェスティバル</span></h3><p><span class="wb">2026年は10月10日・11日</span></p><p><span class="wb">勝連城跡</span><span class="wb">（宿から車15分）</span></p></article>
-          <article class="event"><h3><span class="wb">石川</span><span class="wb">ハーリー大会</span></h3><p><span class="wb">2026年は10月18日</span></p><p><span class="wb">石川漁港周辺</span></p></article>
-          <article class="event"><h3><span class="wb">沖縄観光闘牛</span></h3><p><span class="wb">2026年は10月17日</span></p><p><span class="wb">石川多目的ドーム闘牛場</span><span class="wb">（宿から車30分）</span></p></article>
+          <article class="event"><h3><span class="wb">全島獅子舞</span><span class="wb">フェスティバル</span></h3><p><span class="wb">2026年は10月11日</span><span class="wb">（2027年は未発表）</span></p><p><span class="wb">勝連城跡</span><span class="wb">（宿から車15分）</span></p></article>
+          <article class="event"><h3><span class="wb">石川</span><span class="wb">ハーリー大会</span></h3><p><span class="wb">2026年は10月18日</span><span class="wb">（2027年は未発表）</span></p><p><span class="wb">石川漁港周辺</span></p></article>
+          <article class="event"><h3><span class="wb">沖縄観光闘牛</span></h3><p><span class="wb">2026年は10月17日</span><span class="wb">（2027年は未発表）</span></p><p><span class="wb">石川多目的ドーム闘牛場</span><span class="wb">（宿から車30分）</span></p></article>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-11" aria-labelledby="events-tab-11" tabindex="0" hidden>
-          <article class="event"><h3><span class="wb">秋の</span><span class="wb">全島闘牛大会</span></h3><p><span class="wb">2025年は11月9日</span></p><p><span class="wb">石川多目的ドーム闘牛場</span><span class="wb">（宿から車30分）</span></p></article>
-          <article class="event"><h3><span class="wb">沖縄観光闘牛</span></h3><p><span class="wb">2026年は11月14日</span></p><p><span class="wb">石川多目的ドーム闘牛場</span><span class="wb">（宿から車30分）</span></p></article>
+          <article class="event"><h3><span class="wb">秋の</span><span class="wb">全島闘牛大会</span></h3><p><span class="wb">2026年は11月8日</span><span class="wb">（2027年は未発表）</span></p><p><span class="wb">石川多目的ドーム闘牛場</span><span class="wb">（宿から車30分）</span></p></article>
+          <article class="event"><h3><span class="wb">沖縄観光闘牛</span></h3><p><span class="wb">2026年は11月14日</span><span class="wb">（2027年は未発表）</span></p><p><span class="wb">石川多目的ドーム闘牛場</span><span class="wb">（宿から車30分）</span></p></article>
         </div>
         <div class="events-panel" role="tabpanel" id="events-panel-12" aria-labelledby="events-tab-12" tabindex="0" hidden>
           <article class="event"><h3><span class="wb">沖縄観光闘牛</span></h3><p><span class="wb">2026年は12月27日</span></p><p><span class="wb">石川多目的ドーム闘牛場</span><span class="wb">（宿から車30分）</span></p></article>
@@ -1348,8 +1322,7 @@
     <section class="section space" id="gallery">
       <div class="section-inner">
         <div class="space-head">
-          <h2 class="section-title space-title" lang="en">Bigger on the inside</h2>
-          <p class="space-title-ja"><span class="np">外から見るより</span><span class="np">中のほうが広い</span></p>
+          <h2 class="section-title space-title"><span class="np">地元の生活に</span><span class="np">溶け込みながら</span><br class="pc"><span class="np">ディープな沖縄を巡る</span></h2>
           <p class="section-copy"><span class="wb">リビングと</span><span class="wb">キッチン、</span><span class="wb">寝室3部屋、</span><span class="wb">浴室を</span><span class="wb">6名まで</span><span class="wb">使えます。</span><span class="wb">設備は</span><span class="wb">新しく、</span><span class="wb">調理器具と</span><span class="wb">ボードゲームも</span><span class="wb">そろっています。</span></p>
         </div>
         <div class="space-summary"><span class="nowrap">1棟貸切 ·</span> <span class="nowrap">最大6名 ·</span> <span class="nowrap">寝室3 ·</span> <span class="nowrap">ベッド7 ·</span> <span class="nowrap">バス1 ·</span> <span class="nowrap">90㎡</span></div>
@@ -1380,7 +1353,6 @@
             <div><dt>布団</dt><dd>4組</dd></div>
             <div><dt>ソファベッド</dt><dd>1台</dd></div>
           </dl>
-          <p class="sleeping-note">6名以上は1名につき2,000円の追加料金がかかります（Booking.com の宿の規則より）。</p>
         </div>
       </div>
     </section>
@@ -1477,7 +1449,7 @@
       <div class="section-inner">
         <h2 id="faq-title" class="section-title">よくある質問</h2>
         <div class="faq-list">
-          <details><summary><span class="wb">何人まで</span><span class="wb">泊まれますか？</span></summary><p><span class="wb">最大6名です。</span><span class="wb">6名以上は</span><span class="wb">1名につき</span><span class="wb">2,000円の</span><span class="wb">追加料金が</span><span class="wb">かかります</span><span class="wb">（Booking.com の</span><span class="wb">宿の規則より）。</span></p></details>
+          <details><summary><span class="wb">何人まで</span><span class="wb">泊まれますか？</span></summary><p><span class="wb">最大6名です。</span></p></details>
           <details><summary><span class="wb">寝具は</span><span class="wb">何がありますか？</span></summary><p><span class="wb">シングルベッド2台、</span><span class="wb">布団4組、</span><span class="wb">ソファベッド1台です。</span><span class="wb">寝室は</span><span class="wb">3部屋あります。</span></p></details>
           <details><summary><span class="wb">駐車場は</span><span class="wb">ありますか？</span></summary><p><span class="wb">普通車2台・</span><span class="wb">軽自動車3台まで</span><span class="wb">無料で</span><span class="wb">停められます。</span></p></details>
           <details><summary><span class="wb">チェックインと</span><span class="wb">チェックアウトの</span><span class="wb">時間は？</span></summary><p><span class="wb">チェックインは</span><span class="wb">16:00〜22:00、</span><span class="wb">チェックアウトは</span><span class="wb">10:00までです。</span></p></details>
