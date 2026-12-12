@@ -801,6 +801,11 @@
       }
     }
 
+    .rooms-jump { width: min(1120px, calc(100% - 48px)); padding: 12px 0; text-align: left; }
+    .rooms-jump .peek-link { justify-content: flex-start; margin-top: 0; }
+    @media (max-width: 640px) {
+      .rooms-jump { width: min(1120px, calc(100% - 40px)); }
+    }
     .area-lead { margin: 24px 0 34px; }
     .area .area-lead,
     .area .journey-description { contain: inline-size; }
@@ -1132,7 +1137,6 @@
           <p class="section-copy area-lead"><span class="wb">本島の観光地の多くは</span><span class="wb">西側です。</span><span class="wb">一方で東海岸のうるまには</span><span class="wb">昔ながらの伝統や文化と</span><span class="wb">自然が残っています。</span><span class="wb">歩いて10分の範囲に</span><span class="wb">スーパーと飲食店があり、</span><span class="wb">生活にも不自由しません。</span><span class="wb">YASUMIBA は</span><span class="wb">うるま市の住宅街にある</span><span class="wb">一軒家です。</span></p>
           <div class="neighborhood">
             <h3 class="route-time">宿のまわり</h3>
-            <p class="route-note"><span class="wb">徒歩10分圏内に</span><span class="wb">飲食店と</span><span class="wb">スーパーあり</span></p>
             <p class="guest-notes-label">宿泊者のお声</p>
             <ul class="guest-notes">
               <li><span class="wb">「コンビニ、</span><span class="wb">スーパー、</span><span class="wb">居酒屋も</span><span class="wb">近くにあり、</span><span class="wb">便利でした。」</span></li>
@@ -1246,7 +1250,7 @@
                   <img src="photos/spots/heshikiya-ferry.jpg" alt="津堅島へ向かう高速船の船内" width="1200" height="800" loading="lazy" decoding="async">
                 </div>
                 <div class="route-note" id="journey-2-1" hidden>
-                  <p><span class="wb">畑の多くが</span><span class="wb">にんじん畑で</span><span class="wb">「キャロットアイランド」と</span><span class="wb">呼ばれる島。</span><span class="wb">旬は2〜5月です。</span><span class="wb">この島で育った</span><span class="wb">にんじんは</span><span class="wb">フルーツ並みの糖度になります。</span><span class="wb">生搾り100%の</span><span class="wb">ジュースは絶品。</span><span class="wb">時期が合えば、</span><span class="wb">うるマルシェや</span><span class="wb">島の商店、</span><span class="wb">神谷荘で買えるかも。</span><span class="wb">港から北の</span><span class="wb">ヤジリ浜までは</span><span class="wb">約2.5km。</span><span class="wb">民家とにんじん畑の間を</span><span class="wb">抜けていきます。</span><span class="wb">平敷屋港から</span><span class="wb">フェリーで30分、</span><span class="wb">高速船で15分。</span></p>
+                  <p><span class="wb">畑の多くが</span><span class="wb">にんじん畑で</span><span class="wb">「キャロットアイランド」と</span><span class="wb">呼ばれる島。</span><span class="wb">旬は2〜5月です。</span><span class="wb">時期が合えば、</span><span class="wb">うるマルシェや</span><span class="wb">島の商店、</span><span class="wb">神谷荘で買えるかも。</span><span class="wb">この島で育った</span><span class="wb">にんじんは</span><span class="wb">フルーツ並みの糖度になります。</span><span class="wb">生搾り100%の</span><span class="wb">ジュースは絶品。</span><span class="wb">港から北の</span><span class="wb">ヤジリ浜までは</span><span class="wb">約2.5km。</span><span class="wb">民家とにんじん畑の間を</span><span class="wb">抜けていきます。</span><span class="wb">平敷屋港から</span><span class="wb">フェリーで30分、</span><span class="wb">高速船で15分。</span></p>
                   <img src="photos/spots/tsuken.jpg" alt="津堅島の浜" width="1200" height="800" loading="lazy" decoding="async">
                 </div>
               </div>
@@ -1260,6 +1264,8 @@
         </div>
       </div>
     </section>
+
+    <div class="section-inner rooms-jump"><a class="peek-link" href="#gallery">部屋の写真を見る（19枚）</a></div>
 
     <section class="section events" aria-labelledby="events-title">
       <div class="section-inner">
@@ -1325,7 +1331,7 @@
           <h2 class="section-title space-title"><span class="np">地元の生活に</span><span class="np">溶け込みながら</span><br class="pc"><span class="np">ディープな沖縄を巡る</span></h2>
           <p class="section-copy"><span class="wb">リビングと</span><span class="wb">キッチン、</span><span class="wb">寝室3部屋、</span><span class="wb">浴室を</span><span class="wb">6名まで</span><span class="wb">使えます。</span><span class="wb">設備は</span><span class="wb">新しく、</span><span class="wb">調理器具と</span><span class="wb">ボードゲームも</span><span class="wb">そろっています。</span></p>
         </div>
-        <div class="space-summary"><span class="nowrap">1棟貸切 ·</span> <span class="nowrap">最大6名 ·</span> <span class="nowrap">寝室3 ·</span> <span class="nowrap">ベッド7 ·</span> <span class="nowrap">バス1 ·</span> <span class="nowrap">90㎡</span></div>
+        <div class="space-summary"><span class="nowrap">1棟貸切 ·</span> <span class="nowrap">最大6名 ·</span> <span class="nowrap">寝室3 ·</span> <span class="nowrap">バス1 ·</span> <span class="nowrap">90㎡</span></div>
         <div class="gallery-tabs" role="tablist" aria-label="部屋の写真">
           <button type="button" role="tab" id="gallery-tab-0" aria-controls="galleryPanel" aria-selected="true" tabindex="0">リビング</button>
           <button type="button" role="tab" id="gallery-tab-1" aria-controls="galleryPanel" aria-selected="false" tabindex="-1">寝室</button>
